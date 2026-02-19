@@ -1,6 +1,19 @@
-"dependencies": {
-  "@whiskeysockets/baileys": "latest",
-  "node-cron": "latest",
-  "axios": "latest",
-  "qrcode-terminal": "latest"
+{
+  "name": "senuz-auto-status-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Auto Status Caption and Scheduled Status Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "axios": "latest",
+    "node-cron": "latest",
+    "pino": "latest",
+    "fs-extra": "latest",
+    "qrcode-terminal": "latest"
+  },
+  "author": "Senuz",
+  "license": "ISC"
 }
