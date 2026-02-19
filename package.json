@@ -14,6 +14,5 @@
     "fs-extra": "latest",
     "qrcode-terminal": "latest"
   },
-  "author": "Senuz",
-  "license": "ISC"
+  "author": "Senuz"
 }
