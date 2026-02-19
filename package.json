@@ -1,0 +1,6 @@
+"dependencies": {
+  "@whiskeysockets/baileys": "latest",
+  "node-cron": "latest",
+  "axios": "latest",
+  "qrcode-terminal": "latest"
+}
